@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Akash Nair - Futuristic Developer Portfolio">
+    <title>Akash Nair | Portfolio</title>
+    <!-- Fonts for a futuristic tech look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Custom Cursor Glow -->
+    <div id="cursor-glow"></div>
+
+    <header>
+        <nav>
+            <div class="logo">AKASH<span>.DEV</span></div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#projects" class="nav-item">Projects</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#contact" class="nav-item focus-btn">Connect</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <h2 class="greeting">System Initiated. Welcome.</h2>
+                <h1 class="name glow-text">Akash Nair</h1>
+                <div class="tagline-container">
+                    <span id="typing-text"></span><span class="cursor">|</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn btn-glow"><i class="fa-solid fa-code"></i> View
+                        Projects</a>
+                    <a href="#contact" class="btn secondary-btn glass"><i class="fa-solid fa-terminal"></i> Initialize
+                        Contact</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <span class="section-num">01.</span>
+                <h2>System Overview</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-container glass panel">
+                <div class="about-text">
+                    <p class="lead">I code solutions that don't just work—they perform, scale, and generate revenue.</p>
+                    <p>I am a student developer focused on building high-impact software, ranging from intelligent AI
+                        tools to optimized web interfaces. My approach merges modern, premium aesthetics with robust
+                        engineering principles, ensuring every line of code adds tangible value.</p>
+                    <p>Whether navigating complex data pipelines or crafting pixel-perfect UI experiences, my baseline
+                        objective remains: <strong>Deploy excellence.</strong></p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box glass">
+                        <h3>100%</h3>
+                        <p>Uptime Mindset</p>
+                    </div>
+                    <div class="stat-box glass">
+                        <h3>&infin;</h3>
+                        <p>Learning Drive</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <span class="section-num">02.</span>
+                <h2>Deployed Modules</h2>
+                <div class="line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass hover-glow">
+                    <div class="project-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=600');">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Agentic AI</span>
+                        <h3>CHEF AI</h3>
+                        <p>An intelligent cooking assistant that suggests recipes based on available ingredients,
+                            dietary preferences, and skill level. It can guide users step-by-step while cooking and even
+                            optimize meals for health and taste.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>NumPy</span>
+                            <span>Pandas</span>
+                            <span>Scikit-learn</span>
+                        </div>
+                        <a href="https://cheff-ai.streamlit.app/" class="project-link" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2
+                <div class="project-card glass hover-glow">
+                    <div class="project-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=600');">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Web Interface</span>
+                        <h3>DecipherDrill</h3>
+                        <p>A smart learning tool designed to help users improve problem-solving and coding skills
+                            through guided practice. It breaks down complex questions, provides hints, and reinforces
+                            concepts with structured drills.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                        </div>
+                        <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div> -->
+
+                <!-- Project 3
+                <div class="project-card glass hover-glow">
+                    <div class="project-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600');">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">Data Visualization</span>
+                        <h3>Analytics Dashboard</h3>
+                        <p>A sleek, interactive dashboard built to handle dynamic data flows, visualizing complex
+                            metrics through a streamlined, dark-mode accessible UI.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>D3.js</span>
+                            <span>Tailwind</span>
+                        </div>
+                        <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <span class="section-num">03.</span>
+                <h2>Core Competencies</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-container glass panel">
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-microchip neon-icon"></i> Low-Level & Core</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-globe neon-icon"></i> Web Architecture</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML5 / CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-brain neon-icon"></i> AI & Integrations</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">AI Tooling</span>
+
+                        <span class="skill-tag">Prompt Engineering</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="section-header">
+                <span class="section-num">04.</span>
+                <h2>Establish Connection</h2>
+                <div class="line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-card glass">
+                    <i class="fa-solid fa-envelope contact-icon"></i>
+                    <h3>Email Link</h3>
+                    <p>Direct priority message.</p>
+                    <a href="mailto:nairakash786@gmail.com" class="btn primary-btn btn-sm">Transmit <i
+                            class="fa-solid fa-paper-plane"></i></a>
+                </div>
+                <div class="contact-card glass">
+                    <i class="fa-brands fa-linkedin contact-icon"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Professional network.</p>
+                    <a href="https://www.linkedin.com/in/akash-nair-675b5b330/" class="btn primary-btn btn-sm"
+                        target="_blank" rel="noopener noreferrer">Connect <i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <div class="contact-card glass">
+                    <i class="fa-brands fa-github contact-icon"></i>
+                    <h3>GitHub</h3>
+                    <p>Code repositories.</p>
+                    <a href="https://github.com/akashnair2005" class="btn primary-btn btn-sm" target="_blank"
+                        rel="noopener noreferrer">View <i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Akash Nair. Built with <i class="fa-solid fa-bolt neon-icon" style="font-size: 0.8rem;"></i>
+                energy.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
